@@ -1,0 +1,11 @@
+# Debug
+debug_*.php
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editeurs
+.vscode/
+.idea/
+*.swp

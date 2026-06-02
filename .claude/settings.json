@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/xampp/htdocs/budget-collaboratif/**)",
+      "PowerShell(php -r \"echo password_hash\\('Admin123!', PASSWORD_BCRYPT, ['cost'=>12]\\);\")",
+      "PowerShell(php -r \"echo password_hash\\('User123!', PASSWORD_BCRYPT, ['cost'=>12]\\);\")",
+      "PowerShell(curl -s \"http://localhost/budget-collaboratif/debug_login.php\")",
+      "PowerShell(Invoke-WebRequest -Uri \"http://localhost/budget-collaboratif/debug_login.php\" -UseBasicParsing)",
+      "PowerShell(gh auth status)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git commit *)"
+    ]
+  }
+}
